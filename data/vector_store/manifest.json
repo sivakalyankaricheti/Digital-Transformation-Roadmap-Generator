@@ -1,0 +1,9 @@
+{
+  "fingerprint": "134729e9d597877295d4",
+  "chunk_words": 200,
+  "overlap_words": 40,
+  "embedder": "lsa",
+  "n_chunks": 134,
+  "n_documents": 3,
+  "built_at": "2026-12-01 22:55:30"
+}

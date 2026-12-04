@@ -1,0 +1,22 @@
+FICTIONAL DEMO CASE: FOURNIL DES CANUTS, LYON
+
+Business profile
+Fournil des Canuts is a fictional independent bakery and café business in Lyon with two locations, 24 employees, and annual revenue of approximately €1.8 million. The owners want to grow carefully while keeping product quality, local identity, and staff wellbeing central. One owner leads operations and the other leads sales and finance. A store manager works at each location. The company has no dedicated IT team.
+
+Current situation
+The point-of-sale systems at the two shops are separate. Daily sales are exported as spreadsheets, and managers combine them manually each week. The website shows opening hours and a basic product list but does not accept pre-orders. Customer questions and catering requests arrive by phone, social media, and email, with no shared record. The team tracks ingredient purchases and unsold products on paper. Waste varies by day, but the bakery has not established a reliable baseline. Staff schedules are prepared in spreadsheets and changed by messaging apps.
+
+Business objectives for the next 18 months
+1. Launch online pre-orders for collection at either shop within six months, with a clear process for capacity limits and refunds.
+2. Reduce unsold food by 20% within twelve months after establishing a four-week baseline, while keeping product availability and food safety acceptable.
+3. Increase repeat customer purchases by 10% within twelve months of launch, measured with an opt-in loyalty program.
+4. Reduce weekly time spent combining sales reports from about six hours to under one hour within four months.
+5. Improve schedule visibility and reduce avoidable last-minute shift changes, without introducing automated staff scoring or surveillance.
+
+Constraints and risks
+The owners have a maximum transformation investment envelope of €65,000 for the first 18 months, including implementation and first-year recurring fees. They can allocate one owner for about one day per week and each store manager for two hours per week. The bakery cannot pause normal production or shop operations during implementation. A small technology provider can support configuration, but the owners want to avoid dependence on a single vendor. Customer data must be limited to what is needed, collected with clear consent where required, access-controlled, and retained only as long as needed. Staff should help design schedule changes and receive practical training. Any demand forecasting should begin as decision support with a human review, not automatic production instructions.
+
+Known dependencies and assumptions
+Online pre-orders depend on a reliable shared product and availability list, payment/refund handling, and a collection workflow at both sites. Sales reporting depends on reconciling product and category codes across the two tills. Waste reduction depends on recording unsold quantities consistently before forecasting is attempted. Loyalty enrollment is optional and should not block guest purchases. The €65,000 cap is a case assumption supplied for this demo; vendor quotes, tax treatment, and current system contracts have not been verified. Baseline sales, waste, repeat-purchase, and schedule-change measures still need to be collected.
+
+All organizations, people, amounts, targets, and operational details in this case are fictional demo assumptions. Validate them before using a generated roadmap for a real business decision.
